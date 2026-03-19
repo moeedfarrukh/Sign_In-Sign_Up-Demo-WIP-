@@ -1,0 +1,1472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign / Sign Up Journey · M's App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-decor">
+    <div class="decor-blob blob-1"></div>
+    <div class="decor-blob blob-2"></div>
+    <div class="decor-blob blob-3"></div>
+    <div class="decor-dots"></div>
+  </div>
+  <div class="app">
+    <main class="app-main">
+      <h1 class="page-title">Sign / Sign Up Journey</h1>
+      <p class="step-hint">Click a step to view</p>
+      <nav class="step-links" aria-label="Step navigation">
+        <button type="button" class="step-link" data-step="1">Sign in</button>
+        <button type="button" class="step-link" data-step="2">Forgot Password</button>
+        <button type="button" class="step-link" data-step="3">Set New Password</button>
+        <button type="button" class="step-link" data-step="4">Account Setup</button>
+        <button type="button" class="step-link" data-step="5">Complete Profile</button>
+        <button type="button" class="step-link" data-step="6">Dashboard</button>
+      </nav>
+
+      <!-- Step content (hidden on page, shown in modal) -->
+      <!-- Step 1: Sign in -->
+      <section class="step-section step-content-source" id="step-1" data-step="1" aria-hidden="true">
+        <h2 class="step-heading">Step 1: Sign in</h2>
+        <div class="views-row">
+          <!-- User View: Mobile + Laptop (overlapping) -->
+          <div class="view-column">
+            <span class="view-label">User View</span>
+            <div class="role-devices">
+              <div class="device-group">
+              <div class="device-preview laptop">
+                <span class="device-label">Laptop</span>
+                <div class="laptop-frame">
+                  <div class="laptop-screen">
+                    <div class="card-block initial-card" data-role="customer">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title">Let's get you <span class="accent">logged in.</span></h3>
+                        <p class="card-subtitle role-subtitle" data-role="customer">Start finding your favourites and earning exclusive discounts.</p>
+                        <p class="card-subtitle role-subtitle" data-role="rider" style="display:none">Sign in to view deliveries and earnings.</p>
+                        <p class="card-subtitle role-subtitle" data-role="merchant" style="display:none">Manage your store and view analytics.</p>
+                        <div class="role-toggle">
+                          <span class="active" data-role="customer">Customer</span><span data-role="rider">Rider</span><span data-role="merchant">Merchant</span>
+                        </div>
+                      </div>
+                      <div class="role-panel" data-role="customer">
+                        <p class="role-desc">Access your account and manage your activity.</p>
+                        <div class="fake-data">
+                          <div class="fake-row"><span>Last login:</span> 2h ago</div>
+                          <div class="fake-row"><span>Session:</span> Chrome</div>
+                          <div class="fake-row"><span>Saved items:</span> 12</div>
+                        </div>
+                      </div>
+                      <div class="role-panel" data-role="rider" style="display:none">
+                        <p class="role-desc">Sign in to view deliveries and earnings.</p>
+                        <div class="fake-data">
+                          <div class="fake-row"><span>Trips today:</span> 12</div>
+                          <div class="fake-row"><span>Payout:</span> $84.50</div>
+                          <div class="fake-row"><span>Rating:</span> 4.8 ★</div>
+                        </div>
+                      </div>
+                      <div class="role-panel" data-role="merchant" style="display:none">
+                        <p class="role-desc">Manage your store and view analytics.</p>
+                        <div class="fake-data">
+                          <div class="fake-row"><span>Store:</span> Downtown Cafe</div>
+                          <div class="fake-row"><span>Orders:</span> 47 today</div>
+                        </div>
+                      </div>
+                      <div class="social-btns">
+                        <button type="button" class="social-btn">Continue with Apple<svg class="icon-apple" viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M17.05 20.28c-.98.95-2.05.88-3.08.4-1.09-.5-2.08-.48-3.24 0-1.44.62-2.2.44-3.06-.4C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg></button>
+                        <button type="button" class="social-btn">Continue with Google<svg class="icon-google" viewBox="0 0 24 24" width="16" height="16"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg></button>
+                        <button type="button" class="social-btn">Continue with Facebook<span class="icon-fb">f</span></button>
+                      </div>
+                      <div class="divider"><span>or</span></div>
+                      <button type="button" class="email-link">Continue with email</button>
+                      <div class="email-form-wrap">
+                        <button type="button" class="back-link">← Back</button>
+                        <form class="email-form" data-role="customer">
+                          <input type="email" placeholder="you@example.com" required>
+                          <div class="input-wrap">
+                            <input type="password" placeholder="Password" required>
+                            <button type="button" class="toggle-pw" aria-label="Show password">👁</button>
+                          </div>
+                          <a href="#" class="forgot-link">Forgot password?</a>
+                          <button type="submit" class="btn-primary">Sign In</button>
+                        </form>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block initial-card" data-role="customer">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title">Let's get you <span class="accent">logged in.</span></h3>
+                        <p class="card-subtitle role-subtitle" data-role="customer">Start finding your favourites and earning exclusive discounts.</p>
+                        <p class="card-subtitle role-subtitle" data-role="rider" style="display:none">Sign in to view deliveries and earnings.</p>
+                        <p class="card-subtitle role-subtitle" data-role="merchant" style="display:none">Manage your store and view analytics.</p>
+                        <div class="role-toggle">
+                          <span class="active" data-role="customer">Customer</span><span data-role="rider">Rider</span><span data-role="merchant">Merchant</span>
+                        </div>
+                      </div>
+                      <div class="role-panel" data-role="customer">
+                        <p class="role-desc">Access your account and manage your activity.</p>
+                        <div class="fake-data">
+                          <div class="fake-row"><span>Last login:</span> 2 hours ago</div>
+                          <div class="fake-row"><span>Session:</span> Chrome, Windows</div>
+                          <div class="fake-row"><span>Saved items:</span> 12</div>
+                        </div>
+                      </div>
+                      <div class="role-panel" data-role="rider" style="display:none">
+                        <p class="role-desc">Sign in to view deliveries and earnings.</p>
+                        <div class="fake-data">
+                          <div class="fake-row"><span>Trips today:</span> 12</div>
+                          <div class="fake-row"><span>Payout:</span> $84.50</div>
+                          <div class="fake-row"><span>Rating:</span> 4.8 ★</div>
+                        </div>
+                      </div>
+                      <div class="role-panel" data-role="merchant" style="display:none">
+                        <p class="role-desc">Manage your store and view analytics.</p>
+                        <div class="fake-data">
+                          <div class="fake-row"><span>Store:</span> Downtown Cafe</div>
+                          <div class="fake-row"><span>Orders:</span> 47 today</div>
+                        </div>
+                      </div>
+                      <div class="social-btns">
+                        <button type="button" class="social-btn">Continue with Apple<svg class="icon-apple" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M17.05 20.28c-.98.95-2.05.88-3.08.4-1.09-.5-2.08-.48-3.24 0-1.44.62-2.2.44-3.06-.4C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg></button>
+                        <button type="button" class="social-btn">Continue with Google<svg class="icon-google" viewBox="0 0 24 24" width="16" height="16"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg></button>
+                        <button type="button" class="social-btn">Continue with Facebook<span class="icon-fb">f</span></button>
+                      </div>
+                      <div class="divider"><span>or</span></div>
+                      <button type="button" class="email-link">Continue with email</button>
+                      <div class="email-form-wrap">
+                        <button type="button" class="back-link">← Back</button>
+                        <form class="email-form" data-role="customer">
+                          <input type="email" placeholder="you@example.com" required>
+                          <div class="input-wrap">
+                            <input type="password" placeholder="Password" required>
+                            <button type="button" class="toggle-pw" aria-label="Show password">👁</button>
+                          </div>
+                          <a href="#" class="forgot-link">Forgot password?</a>
+                          <button type="submit" class="btn-primary">Sign In</button>
+                        </form>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+          <!-- Rider View: Mobile only -->
+          <div class="view-column">
+            <span class="view-label">Rider View</span>
+            <div class="role-devices rider-only">
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block initial-card" data-role="rider">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title">Let's get you <span class="accent">logged in.</span></h3>
+                        <p class="card-subtitle role-subtitle" data-role="customer" style="display:none">Start finding your favourites and earning exclusive discounts.</p>
+                        <p class="card-subtitle role-subtitle" data-role="rider">Sign in to view deliveries and earnings.</p>
+                        <p class="card-subtitle role-subtitle" data-role="merchant" style="display:none">Manage your store and view analytics.</p>
+                        <div class="role-toggle">
+                          <span data-role="customer">Customer</span><span class="active" data-role="rider">Rider</span><span data-role="merchant">Merchant</span>
+                        </div>
+                      </div>
+                      <div class="role-panel" data-role="customer" style="display:none">
+                        <p class="role-desc">Access your account and manage your activity.</p>
+                        <div class="fake-data">
+                          <div class="fake-row"><span>Last login:</span> 2 hours ago</div>
+                          <div class="fake-row"><span>Session:</span> Chrome, Windows</div>
+                          <div class="fake-row"><span>Saved items:</span> 12</div>
+                        </div>
+                      </div>
+                      <div class="role-panel" data-role="rider">
+                        <p class="role-desc">Sign in to view deliveries and earnings.</p>
+                        <div class="fake-data">
+                          <div class="fake-row"><span>Trips today:</span> 12</div>
+                          <div class="fake-row"><span>Payout:</span> $84.50</div>
+                          <div class="fake-row"><span>Rating:</span> 4.8 ★</div>
+                        </div>
+                      </div>
+                      <div class="role-panel" data-role="merchant" style="display:none">
+                        <p class="role-desc">Manage your store and view analytics.</p>
+                        <div class="fake-data">
+                          <div class="fake-row"><span>Store:</span> Downtown Cafe</div>
+                          <div class="fake-row"><span>Orders:</span> 47 today</div>
+                        </div>
+                      </div>
+                      <div class="social-btns">
+                        <button type="button" class="social-btn">Continue with Apple<svg class="icon-apple" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M17.05 20.28c-.98.95-2.05.88-3.08.4-1.09-.5-2.08-.48-3.24 0-1.44.62-2.2.44-3.06-.4C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg></button>
+                        <button type="button" class="social-btn">Continue with Google<svg class="icon-google" viewBox="0 0 24 24" width="16" height="16"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg></button>
+                        <button type="button" class="social-btn">Continue with Facebook<span class="icon-fb">f</span></button>
+                      </div>
+                      <div class="divider"><span>or</span></div>
+                      <button type="button" class="email-link">Continue with email</button>
+                      <div class="email-form-wrap">
+                        <button type="button" class="back-link">← Back</button>
+                        <form class="email-form" data-role="rider">
+                          <input type="email" placeholder="you@example.com" required>
+                          <div class="input-wrap">
+                            <input type="password" placeholder="Password" required>
+                            <button type="button" class="toggle-pw" aria-label="Show password">👁</button>
+                          </div>
+                          <a href="#" class="forgot-link">Forgot password?</a>
+                          <button type="submit" class="btn-primary">Sign In</button>
+                        </form>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Merchant View: Mobile + Laptop (overlapping) -->
+          <div class="view-column">
+            <span class="view-label">Merchant View</span>
+            <div class="role-devices">
+              <div class="device-group">
+              <div class="device-preview laptop">
+                <span class="device-label">Laptop</span>
+                <div class="laptop-frame">
+                  <div class="laptop-screen">
+                    <div class="card-block initial-card" data-role="merchant">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title">Let's get you <span class="accent">logged in.</span></h3>
+                        <p class="card-subtitle role-subtitle" data-role="customer" style="display:none">Start finding your favourites and earning exclusive discounts.</p>
+                        <p class="card-subtitle role-subtitle" data-role="rider" style="display:none">Sign in to view deliveries and earnings.</p>
+                        <p class="card-subtitle role-subtitle" data-role="merchant">Manage your store and view analytics.</p>
+                        <div class="role-toggle">
+                          <span data-role="customer">Customer</span><span data-role="rider">Rider</span><span class="active" data-role="merchant">Merchant</span>
+                        </div>
+                      </div>
+                      <div class="role-panel" data-role="customer" style="display:none">
+                        <p class="role-desc">Access your account and manage your activity.</p>
+                        <div class="fake-data">
+                          <div class="fake-row"><span>Last login:</span> 2 hours ago</div>
+                          <div class="fake-row"><span>Session:</span> Chrome, Windows</div>
+                          <div class="fake-row"><span>Saved items:</span> 12</div>
+                        </div>
+                      </div>
+                      <div class="role-panel" data-role="rider" style="display:none">
+                        <p class="role-desc">Sign in to view deliveries and earnings.</p>
+                        <div class="fake-data">
+                          <div class="fake-row"><span>Trips today:</span> 12</div>
+                          <div class="fake-row"><span>Payout:</span> $84.50</div>
+                          <div class="fake-row"><span>Rating:</span> 4.8 ★</div>
+                        </div>
+                      </div>
+                      <div class="role-panel" data-role="merchant">
+                        <p class="role-desc">Manage your store and view analytics.</p>
+                        <div class="fake-data">
+                          <div class="fake-row"><span>Store:</span> Downtown Cafe</div>
+                          <div class="fake-row"><span>Orders:</span> 47 today</div>
+                        </div>
+                      </div>
+                      <div class="social-btns">
+                        <button type="button" class="social-btn">Continue with Apple<svg class="icon-apple" viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M17.05 20.28c-.98.95-2.05.88-3.08.4-1.09-.5-2.08-.48-3.24 0-1.44.62-2.2.44-3.06-.4C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg></button>
+                        <button type="button" class="social-btn">Continue with Google<svg class="icon-google" viewBox="0 0 24 24" width="16" height="16"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg></button>
+                        <button type="button" class="social-btn">Continue with Facebook<span class="icon-fb">f</span></button>
+                      </div>
+                      <div class="divider"><span>or</span></div>
+                      <button type="button" class="email-link">Continue with email</button>
+                      <div class="email-form-wrap">
+                        <button type="button" class="back-link">← Back</button>
+                        <form class="email-form" data-role="merchant">
+                          <input type="email" placeholder="you@example.com" required>
+                          <div class="input-wrap">
+                            <input type="password" placeholder="Password" required>
+                            <button type="button" class="toggle-pw" aria-label="Show password">👁</button>
+                          </div>
+                          <a href="#" class="forgot-link">Forgot password?</a>
+                          <button type="submit" class="btn-primary">Sign In</button>
+                        </form>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block initial-card" data-role="merchant">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title">Let's get you <span class="accent">logged in.</span></h3>
+                        <p class="card-subtitle role-subtitle" data-role="customer" style="display:none">Start finding your favourites and earning exclusive discounts.</p>
+                        <p class="card-subtitle role-subtitle" data-role="rider" style="display:none">Sign in to view deliveries and earnings.</p>
+                        <p class="card-subtitle role-subtitle" data-role="merchant">Manage your store and view analytics.</p>
+                        <div class="role-toggle">
+                          <span data-role="customer">Customer</span><span data-role="rider">Rider</span><span class="active" data-role="merchant">Merchant</span>
+                        </div>
+                      </div>
+                      <div class="role-panel" data-role="customer" style="display:none">
+                        <p class="role-desc">Access your account and manage your activity.</p>
+                        <div class="fake-data">
+                          <div class="fake-row"><span>Last login:</span> 2 hours ago</div>
+                          <div class="fake-row"><span>Session:</span> Chrome, Windows</div>
+                          <div class="fake-row"><span>Saved items:</span> 12</div>
+                        </div>
+                      </div>
+                      <div class="role-panel" data-role="rider" style="display:none">
+                        <p class="role-desc">Sign in to view deliveries and earnings.</p>
+                        <div class="fake-data">
+                          <div class="fake-row"><span>Trips today:</span> 12</div>
+                          <div class="fake-row"><span>Payout:</span> $84.50</div>
+                          <div class="fake-row"><span>Rating:</span> 4.8 ★</div>
+                        </div>
+                      </div>
+                      <div class="role-panel" data-role="merchant">
+                        <p class="role-desc">Manage your store and view analytics.</p>
+                        <div class="fake-data">
+                          <div class="fake-row"><span>Store:</span> Downtown Cafe</div>
+                          <div class="fake-row"><span>Orders:</span> 47 today</div>
+                        </div>
+                      </div>
+                      <div class="social-btns">
+                        <button type="button" class="social-btn">Continue with Apple<svg class="icon-apple" viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M17.05 20.28c-.98.95-2.05.88-3.08.4-1.09-.5-2.08-.48-3.24 0-1.44.62-2.2.44-3.06-.4C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg></button>
+                        <button type="button" class="social-btn">Continue with Google<svg class="icon-google" viewBox="0 0 24 24" width="16" height="16"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg></button>
+                        <button type="button" class="social-btn">Continue with Facebook<span class="icon-fb">f</span></button>
+                      </div>
+                      <div class="divider"><span>or</span></div>
+                      <button type="button" class="email-link">Continue with email</button>
+                      <div class="email-form-wrap">
+                        <button type="button" class="back-link">← Back</button>
+                        <form class="email-form" data-role="merchant">
+                          <input type="email" placeholder="you@example.com" required>
+                          <div class="input-wrap">
+                            <input type="password" placeholder="Password" required>
+                            <button type="button" class="toggle-pw" aria-label="Show password">👁</button>
+                          </div>
+                          <a href="#" class="forgot-link">Forgot password?</a>
+                          <button type="submit" class="btn-primary">Sign In</button>
+                        </form>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 2: Forgot Password -->
+      <section class="step-section step-content-source" id="step-2" data-step="2" aria-hidden="true">
+        <h2 class="step-heading">Step 2: Forgot Password</h2>
+        <div class="views-row">
+          <div class="view-column">
+            <span class="view-label">User View</span>
+            <div class="role-devices">
+              <div class="device-group">
+              <div class="device-preview laptop">
+                <span class="device-label">Laptop</span>
+                <div class="laptop-frame">
+                  <div class="laptop-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title">Let's <span class="accent">reset your password.</span></h3>
+                        <p class="card-subtitle">Enter your email and we'll send a reset link.</p>
+                        <div class="role-toggle"><span class="active">Customer</span><span>Rider</span><span>Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <input type="text" class="form-input" value="sarah.j@mail.com" readonly>
+                        <button type="button" class="btn-primary">Send reset link</button>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title">Let's <span class="accent">reset your password.</span></h3>
+                        <p class="card-subtitle">Enter your email and we'll send a reset link.</p>
+                        <div class="role-toggle"><span class="active">Customer</span><span>Rider</span><span>Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <input type="text" class="form-input" value="sarah.j@mail.com" readonly>
+                        <button type="button" class="btn-primary">Send reset link</button>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+          <div class="view-column">
+            <span class="view-label">Rider View</span>
+            <div class="role-devices rider-only">
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title">Let's <span class="accent">reset your password.</span></h3>
+                        <p class="card-subtitle">Enter your email and we'll send a reset link.</p>
+                        <div class="role-toggle"><span>Customer</span><span class="active">Rider</span><span>Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <input type="text" class="form-input" value="mike.rider@work.com" readonly>
+                        <button type="button" class="btn-primary">Send reset link</button>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="view-column">
+            <span class="view-label">Merchant View</span>
+            <div class="role-devices">
+              <div class="device-group">
+              <div class="device-preview laptop">
+                <span class="device-label">Laptop</span>
+                <div class="laptop-frame">
+                  <div class="laptop-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title">Let's <span class="accent">reset your password.</span></h3>
+                        <p class="card-subtitle">Enter your email and we'll send a reset link.</p>
+                        <div class="role-toggle"><span>Customer</span><span>Rider</span><span class="active">Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <input type="text" class="form-input" value="admin@downtowncafe.com" readonly>
+                        <button type="button" class="btn-primary">Send reset link</button>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title">Let's <span class="accent">reset your password.</span></h3>
+                        <p class="card-subtitle">Enter your email and we'll send a reset link.</p>
+                        <div class="role-toggle"><span>Customer</span><span>Rider</span><span class="active">Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <input type="text" class="form-input" value="admin@downtowncafe.com" readonly>
+                        <button type="button" class="btn-primary">Send reset link</button>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 3 -->
+      <section class="step-section step-content-source" id="step-3" data-step="3" aria-hidden="true">
+        <h2 class="step-heading">Step 3: Set New Password / Account Setup</h2>
+        <div class="views-row">
+          <div class="view-column">
+            <span class="view-label">User View</span>
+            <div class="role-devices">
+              <div class="device-group">
+              <div class="device-preview laptop">
+                <span class="device-label">Laptop</span>
+                <div class="laptop-frame">
+                  <div class="laptop-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title">Let's <span class="accent">set up your account.</span></h3>
+                        <p class="card-subtitle">Create a new password or add your business info.</p>
+                        <div class="role-toggle"><span class="active">Customer</span><span>Rider</span><span>Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <input type="text" class="form-input" value="••••••••" readonly>
+                        <input type="text" class="form-input" value="••••••••" readonly>
+                        <button type="button" class="btn-primary">Update password</button>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title">Let's <span class="accent">set up your account.</span></h3>
+                        <p class="card-subtitle">Create a new password or add your business info.</p>
+                        <div class="role-toggle"><span class="active">Customer</span><span>Rider</span><span>Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <input type="text" class="form-input" value="••••••••" readonly>
+                        <input type="text" class="form-input" value="••••••••" readonly>
+                        <button type="button" class="btn-primary">Update password</button>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+          <div class="view-column">
+            <span class="view-label">Rider View</span>
+            <div class="role-devices rider-only">
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title">Let's <span class="accent">set up your account.</span></h3>
+                        <p class="card-subtitle">Create a new password or add your business info.</p>
+                        <div class="role-toggle"><span>Customer</span><span class="active">Rider</span><span>Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <input type="text" class="form-input" value="••••••••" readonly>
+                        <input type="text" class="form-input" value="••••••••" readonly>
+                        <button type="button" class="btn-primary">Confirm</button>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="view-column">
+            <span class="view-label">Merchant View</span>
+            <div class="role-devices">
+              <div class="device-group">
+              <div class="device-preview laptop">
+                <span class="device-label">Laptop</span>
+                <div class="laptop-frame">
+                  <div class="laptop-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title">Let's <span class="accent">set up your account.</span></h3>
+                        <p class="card-subtitle">Create a new password or add your business info.</p>
+                        <div class="role-toggle"><span>Customer</span><span>Rider</span><span class="active">Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <input type="text" class="form-input" value="Downtown Cafe" readonly>
+                        <input type="text" class="form-input" value="123 Main St" readonly>
+                        <div class="step-actions">
+                          <button type="button" class="btn-primary">Continue</button>
+                          <button type="button" class="skip-link">Skip for now</button>
+                        </div>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title">Let's <span class="accent">set up your account.</span></h3>
+                        <p class="card-subtitle">Create a new password or add your business info.</p>
+                        <div class="role-toggle"><span>Customer</span><span>Rider</span><span class="active">Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <input type="text" class="form-input" value="Downtown Cafe" readonly>
+                        <input type="text" class="form-input" value="123 Main St" readonly>
+                        <div class="step-actions">
+                          <button type="button" class="btn-primary">Continue</button>
+                          <button type="button" class="skip-link">Skip for now</button>
+                        </div>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 4 -->
+      <section class="step-section step-content-source" id="step-4" data-step="4" aria-hidden="true">
+        <h2 class="step-heading">Step 4: Account Setup / Verify ID / Bank Details</h2>
+        <div class="views-row">
+          <div class="view-column">
+            <span class="view-label">User View</span>
+            <div class="role-devices">
+              <div class="device-group">
+              <div class="device-preview laptop">
+                <span class="device-label">Laptop</span>
+                <div class="laptop-frame">
+                  <div class="laptop-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title"><span class="accent">Almost there!</span></h3>
+                        <p class="card-subtitle">Verify your details and complete setup.</p>
+                        <div class="role-toggle"><span class="active">Customer</span><span>Rider</span><span>Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <input type="text" class="form-input" value="+1 (555) 123-4567" readonly>
+                        <div class="step-actions">
+                          <button type="button" class="btn-primary">Continue</button>
+                          <button type="button" class="skip-link">Skip for now</button>
+                        </div>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title"><span class="accent">Almost there!</span></h3>
+                        <p class="card-subtitle">Verify your details and complete setup.</p>
+                        <div class="role-toggle"><span class="active">Customer</span><span>Rider</span><span>Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <input type="text" class="form-input" value="+1 (555) 123-4567" readonly>
+                        <div class="step-actions">
+                          <button type="button" class="btn-primary">Continue</button>
+                          <button type="button" class="skip-link">Skip for now</button>
+                        </div>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+          <div class="view-column">
+            <span class="view-label">Rider View</span>
+            <div class="role-devices rider-only">
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title"><span class="accent">Almost there!</span></h3>
+                        <p class="card-subtitle">Verify your details and complete setup.</p>
+                        <div class="role-toggle"><span>Customer</span><span class="active">Rider</span><span>Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <div class="upload-placeholder">📄 ID card uploaded</div>
+                        <div class="upload-placeholder">📄 License uploaded</div>
+                        <div class="step-actions">
+                          <button type="button" class="btn-primary">Submit for review</button>
+                          <button type="button" class="skip-link">Skip for now</button>
+                        </div>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="view-column">
+            <span class="view-label">Merchant View</span>
+            <div class="role-devices">
+              <div class="device-group">
+              <div class="device-preview laptop">
+                <span class="device-label">Laptop</span>
+                <div class="laptop-frame">
+                  <div class="laptop-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title"><span class="accent">Almost there!</span></h3>
+                        <p class="card-subtitle">Verify your details and complete setup.</p>
+                        <div class="role-toggle"><span>Customer</span><span>Rider</span><span class="active">Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <input type="text" class="form-input" value="Account: **** 7890" readonly>
+                        <div class="step-actions">
+                          <button type="button" class="btn-primary">Save</button>
+                          <button type="button" class="skip-link">Skip for now</button>
+                        </div>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title"><span class="accent">Almost there!</span></h3>
+                        <p class="card-subtitle">Verify your details and complete setup.</p>
+                        <div class="role-toggle"><span>Customer</span><span>Rider</span><span class="active">Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <input type="text" class="form-input" value="Account: **** 7890" readonly>
+                        <div class="step-actions">
+                          <button type="button" class="btn-primary">Save</button>
+                          <button type="button" class="skip-link">Skip for now</button>
+                        </div>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 5 -->
+      <section class="step-section step-content-source" id="step-5" data-step="5" aria-hidden="true">
+        <h2 class="step-heading">Step 5: Complete Profile / Bank Setup / Upload Menu</h2>
+        <div class="views-row">
+          <div class="view-column">
+            <span class="view-label">User View</span>
+            <div class="role-devices">
+              <div class="device-group">
+              <div class="device-preview laptop">
+                <span class="device-label">Laptop</span>
+                <div class="laptop-frame">
+                  <div class="laptop-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title"><span class="accent">Complete your profile.</span></h3>
+                        <p class="card-subtitle">Add the final touches to your account.</p>
+                        <div class="role-toggle"><span class="active">Customer</span><span>Rider</span><span>Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <input type="text" class="form-input" value="Sarah Johnson" readonly>
+                        <div class="photo-placeholder">📷 Add photo</div>
+                        <div class="step-actions">
+                          <button type="button" class="btn-primary">Save</button>
+                          <button type="button" class="skip-link">Skip for now</button>
+                        </div>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title"><span class="accent">Complete your profile.</span></h3>
+                        <p class="card-subtitle">Add the final touches to your account.</p>
+                        <div class="role-toggle"><span class="active">Customer</span><span>Rider</span><span>Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <input type="text" class="form-input" value="Sarah Johnson" readonly>
+                        <div class="photo-placeholder">📷 Add photo</div>
+                        <div class="step-actions">
+                          <button type="button" class="btn-primary">Save</button>
+                          <button type="button" class="skip-link">Skip for now</button>
+                        </div>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+          <div class="view-column">
+            <span class="view-label">Rider View</span>
+            <div class="role-devices rider-only">
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title"><span class="accent">Complete your profile.</span></h3>
+                        <p class="card-subtitle">Add the final touches to your account.</p>
+                        <div class="role-toggle"><span>Customer</span><span class="active">Rider</span><span>Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <input type="text" class="form-input" value="**** 4521" readonly>
+                        <input type="text" class="form-input" value="Routing: 021000021" readonly>
+                        <div class="step-actions">
+                          <button type="button" class="btn-primary">Save</button>
+                          <button type="button" class="skip-link">Skip for now</button>
+                        </div>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="view-column">
+            <span class="view-label">Merchant View</span>
+            <div class="role-devices">
+              <div class="device-group">
+              <div class="device-preview laptop">
+                <span class="device-label">Laptop</span>
+                <div class="laptop-frame">
+                  <div class="laptop-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title"><span class="accent">Complete your profile.</span></h3>
+                        <p class="card-subtitle">Add the final touches to your account.</p>
+                        <div class="role-toggle"><span>Customer</span><span>Rider</span><span class="active">Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <div class="upload-placeholder">📋 Menu items: 12 added</div>
+                        <div class="step-actions">
+                          <button type="button" class="btn-primary">Publish menu</button>
+                          <button type="button" class="skip-link">Skip for now</button>
+                        </div>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block step-card">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title"><span class="accent">Complete your profile.</span></h3>
+                        <p class="card-subtitle">Add the final touches to your account.</p>
+                        <div class="role-toggle"><span>Customer</span><span>Rider</span><span class="active">Merchant</span></div>
+                      </div>
+                      <div class="step-content">
+                        <div class="upload-placeholder">📋 Menu items: 12 added</div>
+                        <div class="step-actions">
+                          <button type="button" class="btn-primary">Publish menu</button>
+                          <button type="button" class="skip-link">Skip for now</button>
+                        </div>
+                      </div>
+                      <div class="card-footer">By continuing you agree to our <a href="#">T&Cs</a> and <a href="#">Privacy Policy</a>.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Step 6: Dashboard -->
+      <section class="step-section step-content-source" id="step-6" data-step="6" aria-hidden="true">
+        <h2 class="step-heading">Step 6: Dashboard</h2>
+        <div class="views-row">
+          <div class="view-column">
+            <span class="view-label">User View</span>
+            <div class="role-devices">
+              <div class="device-group">
+              <div class="device-preview laptop">
+                <span class="device-label">Laptop</span>
+                <div class="laptop-frame">
+                  <div class="laptop-screen">
+                    <div class="card-block dashboard-card" data-role="user">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title"><span class="accent">You're all set!</span></h3>
+                        <p class="card-subtitle">Welcome to your dashboard.</p>
+                        <div class="role-toggle"><span class="active">Customer</span><span>Rider</span><span>Merchant</span></div>
+                      </div>
+                      <div class="dashboard-body">
+                        <div class="dashboard-greeting">
+                          <span class="dashboard-avatar">S</span>
+                          <div class="greeting-text">
+                            <span class="greeting-name">Hi, Sarah</span>
+                            <span class="greeting-sub">Marketplace Dashboard</span>
+                          </div>
+                        </div>
+                        <div class="dashboard-tabs user-tabs">
+                          <button type="button" class="dashboard-tab active" data-tab="overview">Overview</button>
+                          <button type="button" class="dashboard-tab" data-tab="language">Language</button>
+                          <button type="button" class="dashboard-tab" data-tab="bank">Bank accounts</button>
+                          <button type="button" class="dashboard-tab" data-tab="profile">User info</button>
+                        </div>
+                        <div class="dashboard-stats">
+                          <div class="stat-item stat-orders"><span class="stat-icon">📦</span><div><span class="stat-value">3</span><span class="stat-label">Active orders</span></div></div>
+                          <div class="stat-item stat-saved"><span class="stat-icon">❤</span><div><span class="stat-value">12</span><span class="stat-label">Saved items</span></div></div>
+                        </div>
+                        <div class="dashboard-section">
+                          <span class="section-label">Recent activity</span>
+                          <div class="dashboard-list">
+                            <div class="list-item" data-status="transit"><span>Order #2847</span><span class="status-pill">In transit</span></div>
+                            <div class="list-item" data-status="transit"><span>Order #2848</span><span class="status-pill">In transit</span></div>
+                          </div>
+                        </div>
+                        <button type="button" class="btn-primary">View all orders</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block dashboard-card" data-role="user">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title"><span class="accent">You're all set!</span></h3>
+                        <p class="card-subtitle">Welcome to your dashboard.</p>
+                        <div class="role-toggle"><span class="active">Customer</span><span>Rider</span><span>Merchant</span></div>
+                      </div>
+                      <div class="dashboard-body">
+                        <div class="dashboard-greeting">
+                          <span class="dashboard-avatar">S</span>
+                          <div class="greeting-text"><span class="greeting-name">Hi, Sarah</span><span class="greeting-sub">Marketplace</span></div>
+                        </div>
+                        <div class="dashboard-tabs user-tabs">
+                          <button type="button" class="dashboard-tab active" data-tab="overview">Overview</button>
+                          <button type="button" class="dashboard-tab" data-tab="language">Language</button>
+                          <button type="button" class="dashboard-tab" data-tab="bank">Bank</button>
+                          <button type="button" class="dashboard-tab" data-tab="profile">Profile</button>
+                        </div>
+                        <div class="dashboard-stats">
+                          <div class="stat-item stat-orders"><span class="stat-icon">📦</span><div><span class="stat-value">3</span><span class="stat-label">Orders</span></div></div>
+                          <div class="stat-item stat-saved"><span class="stat-icon">❤</span><div><span class="stat-value">12</span><span class="stat-label">Saved</span></div></div>
+                        </div>
+                        <div class="dashboard-section">
+                          <span class="section-label">Recent</span>
+                          <div class="dashboard-list">
+                            <div class="list-item" data-status="transit"><span>#2847</span><span class="status-pill">In transit</span></div>
+                          </div>
+                        </div>
+                        <button type="button" class="btn-primary">View orders</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+          <div class="view-column">
+            <span class="view-label">Rider View</span>
+            <div class="role-devices rider-only">
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block dashboard-card" data-role="rider">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title"><span class="accent">You're all set!</span></h3>
+                        <p class="card-subtitle">Welcome to your dashboard.</p>
+                        <div class="role-toggle"><span>Customer</span><span class="active">Rider</span><span>Merchant</span></div>
+                      </div>
+                      <div class="dashboard-body">
+                        <div class="dashboard-greeting rider-greeting">
+                          <span class="dashboard-avatar rider-avatar">R</span>
+                          <div class="greeting-text">
+                            <span class="greeting-name">Rider Dashboard</span>
+                            <span class="dashboard-badge online">● Online</span>
+                          </div>
+                        </div>
+                        <div class="dashboard-tabs rider-tabs">
+                          <button type="button" class="dashboard-tab active" data-tab="shift">Shift</button>
+                          <button type="button" class="dashboard-tab" data-tab="profile">Profile</button>
+                          <button type="button" class="dashboard-tab" data-tab="earnings">Earnings</button>
+                        </div>
+                        <div class="dashboard-stats">
+                          <div class="stat-item stat-trips"><span class="stat-icon">🛵</span><div><span class="stat-value">12</span><span class="stat-label">Trips today</span></div></div>
+                          <div class="stat-item stat-earnings"><span class="stat-icon">💰</span><div><span class="stat-value">$84</span><span class="stat-label">Earnings</span></div></div>
+                        </div>
+                        <div class="dashboard-section trip-alert">
+                          <div class="list-item trip-request" data-status="new"><span>New trip</span><span class="status-pill highlight">2.3 mi · Accept</span></div>
+                        </div>
+                        <button type="button" class="btn-primary">Accept trip</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="view-column">
+            <span class="view-label">Merchant View</span>
+            <div class="role-devices">
+              <div class="device-group">
+              <div class="device-preview laptop">
+                <span class="device-label">Laptop</span>
+                <div class="laptop-frame">
+                  <div class="laptop-screen">
+                    <div class="card-block dashboard-card" data-role="merchant">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title"><span class="accent">You're all set!</span></h3>
+                        <p class="card-subtitle">Welcome to your dashboard.</p>
+                        <div class="role-toggle"><span>Customer</span><span>Rider</span><span class="active">Merchant</span></div>
+                      </div>
+                      <div class="dashboard-body">
+                        <div class="dashboard-greeting merchant-greeting">
+                          <span class="dashboard-avatar merchant-avatar">M</span>
+                          <div class="greeting-text">
+                            <span class="greeting-name">Store Dashboard</span>
+                            <span class="dashboard-badge live">● Live</span>
+                          </div>
+                        </div>
+                        <div class="dashboard-tabs merchant-tabs">
+                          <button type="button" class="dashboard-tab active" data-tab="orders">Orders</button>
+                          <button type="button" class="dashboard-tab" data-tab="menu">Menu</button>
+                          <button type="button" class="dashboard-tab" data-tab="store">Store</button>
+                          <button type="button" class="dashboard-tab" data-tab="settings">Settings</button>
+                        </div>
+                        <div class="dashboard-stats">
+                          <div class="stat-item stat-orders"><span class="stat-icon">📋</span><div><span class="stat-value">24</span><span class="stat-label">Orders today</span></div></div>
+                          <div class="stat-item stat-revenue"><span class="stat-icon">💵</span><div><span class="stat-value">$412</span><span class="stat-label">Revenue</span></div></div>
+                        </div>
+                        <div class="dashboard-section">
+                          <span class="section-label">Order queue</span>
+                          <div class="dashboard-list">
+                            <div class="list-item" data-status="preparing"><span>Order #2847</span><span class="status-pill">Preparing</span></div>
+                            <div class="list-item" data-status="preparing"><span>Order #2848</span><span class="status-pill">Preparing</span></div>
+                          </div>
+                        </div>
+                        <button type="button" class="btn-primary">Manage orders</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="device-preview mobile">
+                <span class="device-label">Mobile</span>
+                <div class="phone-frame">
+                  <div class="phone-screen">
+                    <div class="card-block dashboard-card" data-role="merchant">
+                      <div class="card-header">
+                        <button type="button" class="card-expand" aria-label="Open in larger view" title="Open in larger view">⤢</button>
+                        <button type="button" class="card-close" aria-label="Close">×</button>
+                        <div class="motion-illustration" role="img" aria-label="Food delivery & marketplace: menu, shopping bags, drinks, rewards" title="Food delivery & marketplace: menu, shopping bags, drinks, rewards">
+                          <div class="illus-bg"></div>
+                          <div class="illus-icon icon-hamburger"><svg viewBox="0 0 48 32" fill="none"><rect x="4" y="6" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="14" width="40" height="4" rx="2" fill="#E8A838"/><rect x="4" y="22" width="40" height="4" rx="2" fill="#E8A838"/><circle cx="12" cy="8" r="3" fill="#D4952E"/><circle cx="36" cy="8" r="3" fill="#D4952E"/></svg></div>
+                          <div class="illus-icon icon-bag-1"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#4A90E2"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#3A7BC8" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-bag-2"><svg viewBox="0 0 32 36" fill="none"><path d="M8 12h16l2 20H6L8 12z" fill="#F5A623"/><path d="M12 12V8a4 4 0 118 0v4" stroke="#E09520" stroke-width="2" fill="none"/></svg></div>
+                          <div class="illus-icon icon-drink"><svg viewBox="0 0 28 36" fill="none"><path d="M6 4h16l-2 28H8L6 4z" fill="#E74C3C"/><rect x="12" y="0" width="4" height="8" rx="1" fill="#95A5A6"/><circle cx="14" cy="34" r="2" fill="#C0392B"/></svg></div>
+                          <div class="illus-icon icon-gift"><svg viewBox="0 0 36 36" fill="none"><rect x="4" y="14" width="28" height="18" rx="2" fill="#F1C40F"/><path d="M18 4v28M10 14h16" stroke="#D4AC0D" stroke-width="2"/><rect x="14" y="4" width="8" height="10" fill="#E74C3C"/></svg></div>
+                          <span class="illus-caption">Food • Marketplace • Delivery</span>
+                        </div>
+                        <h3 class="card-title"><span class="accent">You're all set!</span></h3>
+                        <p class="card-subtitle">Welcome to your dashboard.</p>
+                        <div class="role-toggle"><span>Customer</span><span>Rider</span><span class="active">Merchant</span></div>
+                      </div>
+                      <div class="dashboard-body">
+                        <div class="dashboard-greeting merchant-greeting">
+                          <span class="dashboard-avatar merchant-avatar">M</span>
+                          <div class="greeting-text"><span class="greeting-name">Store</span><span class="dashboard-badge live">● Live</span></div>
+                        </div>
+                        <div class="dashboard-tabs merchant-tabs">
+                          <button type="button" class="dashboard-tab active" data-tab="orders">Orders</button>
+                          <button type="button" class="dashboard-tab" data-tab="menu">Menu</button>
+                          <button type="button" class="dashboard-tab" data-tab="store">Store</button>
+                          <button type="button" class="dashboard-tab" data-tab="settings">Settings</button>
+                        </div>
+                        <div class="dashboard-stats">
+                          <div class="stat-item stat-orders"><span class="stat-icon">📋</span><div><span class="stat-value">24</span><span class="stat-label">Orders</span></div></div>
+                          <div class="stat-item stat-revenue"><span class="stat-icon">💵</span><div><span class="stat-value">$412</span><span class="stat-label">Revenue</span></div></div>
+                        </div>
+                        <div class="dashboard-section">
+                          <span class="section-label">Queue</span>
+                          <div class="dashboard-list">
+                            <div class="list-item" data-status="preparing"><span>#2847</span><span class="status-pill">Preparing</span></div>
+                          </div>
+                        </div>
+                        <button type="button" class="btn-primary">Manage</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>By continuing you agree to our <strong>T&Cs</strong> and <strong>Privacy Policy</strong>. For more information <strong>see here.</strong></p>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- Step popup modal - shows any step's content -->
+  <div class="step-modal-overlay" id="step-modal" aria-hidden="true">
+    <div class="step-modal-backdrop"></div>
+    <div class="step-modal-container">
+      <button type="button" class="step-modal-close" aria-label="Close modal">×</button>
+      <h2 class="step-modal-title"></h2>
+      <div class="step-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Card popup modal -->
+  <div class="card-modal-overlay" id="card-modal" aria-hidden="true">
+    <div class="card-modal-backdrop"></div>
+    <div class="card-modal-container">
+      <button type="button" class="card-modal-close" aria-label="Close modal">×</button>
+      <div class="card-modal-content"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
